@@ -1,0 +1,66 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('~/assets/fonts/Inter-VariableFont.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('~/assets/fonts/Inter-VariableFont.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('~/assets/fonts/Inter-VariableFont.ttf') format('truetype');
+  font-weight: 700; /* Lo standard per il Bold di solito è 700 */
+  font-style: normal;
+}
+
+/* ==========================================================================
+   2. REGISTRAZIONE FONT: ORBITRON (Solo per i Titoli e Grandi Numeri)
+   ========================================================================== */
+@font-face {
+  font-family: 'Orbitron';
+  src: url('~/assets/fonts/Orbitron-VariableFont.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Orbitron';
+  src: url('~/assets/fonts/Orbitron-VariableFont.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* ==========================================================================
+   3. CONFIGURAZIONE DELLE VARIABILI E CLASSI GLOBAL
+   ========================================================================== */
+/* Inter diventa il font predefinito di tutto il sito web */
+$font-family-base: 'Inter', sans-serif;
+
+/* Utility class per applicare Orbitron al volo (es. sui titoli o bottoni) */
+.font-display {
+  font-family: 'Orbitron', sans-serif !important;
+}
+
+/* Classi helper per i pesi (font-weight) */
+.fw-400 {
+  font-weight: 400 !important;
+}
+
+.fw-500 {
+  font-weight: 500 !important;
+}
+
+/* Corretto a 600 se usi un SemiBold, altrimenti Inter Bold mappa sul 700 */
+.fw-600 {
+  font-weight: 600 !important;
+} 
+
+.fw-700 {
+  font-weight: 700 !important;
+}

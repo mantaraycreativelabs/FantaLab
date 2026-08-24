@@ -1,0 +1,40 @@
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/mixins';
+@import 'bootstrap/scss/variables';
+
+@each $breakpoint in map-keys($grid-breakpoints) {
+  @include media-breakpoint-up($breakpoint) {
+    $infix: breakpoint-infix($breakpoint, $grid-breakpoints);
+
+    @each $prop, $abbrev in (font-size: fs) {
+      @for $value from 10 through 60 {
+        .#{$abbrev}#{$infix}-#{$value} {
+          #{$prop}: $value + px !important;
+        }
+      }
+    }
+    @each $prop, $abbrev in (line-height: lh) {
+      @for $value from 20 through 50 {
+        .#{$abbrev}#{$infix}-#{$value} {
+          #{$prop}: $value + px;
+        }
+      }
+    }
+
+    @each $prop, $abbrev in (height: h) {
+      @for $value from 10 through 20 {
+        .#{$abbrev}#{$infix}-#{$value} {
+          #{$prop}: $value + px;
+        }
+      }
+    }
+
+    @each $prop, $abbrev in (flex: flex) {
+      @for $value from 1 through 12 {
+        .#{$abbrev}#{$infix}-#{$value} {
+          #{$prop}: $value;
+        }
+      }
+    }
+  }
+}

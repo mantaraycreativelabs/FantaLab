@@ -1,0 +1,105 @@
+@import "vue-multiselect/dist/vue-multiselect.min.css";
+
+.multiselect__content-wrapper{
+  position: absolute;
+  z-index: 15;
+}
+
+.multiselect__select::before{
+    color: var(--bs-secondary);
+    top: 85%;
+    
+    z-index: 10;
+  }
+.multiselect{
+  .multiselect__select {
+    display:block!important;
+  }
+  .multiselect__tags {
+    width: 100%;
+    height:56px !important;
+    background-color: var(--bs-neutral-light);
+    border-radius: 2rem;
+    padding-top: 1.1rem !important;
+    padding-bottom: 1.1rem !important;
+    display: flex;
+    align-items: center;
+    z-index: 3;
+    border: none;
+
+
+    .multiselect__placeholder {
+      color: black;
+      margin-bottom: 0px;
+      padding-left: 10px;
+      font-size: 14px;
+    }
+  }
+
+  // .multiselect__content-wrapper {
+  //   border-radius: 0px;
+  //   z-index: 2;
+  //   width: fit-content;
+  //   box-sizing: border-box;
+  //   right: 0px;
+  //   top: 80%;
+  // }
+
+
+  // &.multiselect--active {
+  //   &:not(.multiselect--above) {
+  //     .multiselect__content-wrapper {
+  //       border-top-left-radius: 0px 0px;
+  //       border-top-right-radius: 0px 0px;
+  //       margin-top: -45px;
+  //       padding-top: 45px;
+  //       border-top: 0;
+  //     }
+  //   }
+
+  //   &.multiselect--above {
+  //     .multiselect__content-wrapper {
+  //       border-bottom: 0px;
+  //       margin-bottom: -45px;
+  //       padding-bottom: 45px;
+  //       border-bottom-left-radius: 0px 0px;
+  //       border-bottom-right-radius: 0px 0px;
+  //     }
+  //   }
+  // }
+  .multiselect__input {
+    background-color: var(--bs-neutral-light);
+  }
+
+  .multiselect__option {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    white-space: normal;
+    word-break: break-word;
+    width: 100%;
+  }
+}
+
+.multiselect__single{
+  color: black;
+  margin-bottom: 0px;
+  background: transparent;
+  font-size: 14px;
+  padding-left: 10px;
+  margin-top: 1px;
+}
+
+.multiselect{
+    min-height: 60px;
+}
+
+.multiselect__option--highlight {
+    background: var(--bs-primary)!important;
+}
+
+.multiselect__single{
+  font-size: 18px!important;
+}
